@@ -1,0 +1,153 @@
+/* Styles the entire page background, text color, removes default margin, and sets the base font */
+body{
+  background:#121212; /* Sets a dark background color for the whole page */
+  color:#e9e9e9; /* Sets the default text color to a light gray */
+  margin:0; /* Removes default browser margin */
+  font:16px Arial; /* Sets base font size and font family */
+}
+
+/* Styles the top navigation bar */
+.topbar{
+  background:#1b1b1b; /* Dark background for the top bar */
+  padding:2vh 2vw; /* Adds responsive vertical and horizontal padding */
+}
+
+/* Styles the brand or title text */
+.brand{
+  font:22px Arial; /* Sets larger font size for branding */
+  letter-spacing:1px; /* Adds spacing between letters for readability */
+}
+
+/* Wraps main content and centers it */
+.wrap{
+  width:96vw; /* Makes the content nearly full width */
+  margin:2vh auto; /* Centers the content and adds vertical spacing */
+}
+
+/* Defines a full width row container */
+.row{
+  width:100%; /* Makes the row span the full available width */
+}
+
+/* Styles card containers */
+.card{
+  background:#1b1b1b; /* Sets card background color */
+  border:1px solid #2b2b2b; /* Adds a subtle border around the card */
+  padding:2vh 2vw; /* Adds internal spacing */
+  margin:2vh 0; /* Adds vertical spacing between cards */
+}
+
+/* Styles primary buttons */
+.btn{
+  background:#19b59f; /* Sets primary button color */
+  color:#08110f; /* Sets text color for contrast */
+  border:0; /* Removes default border */
+  padding:1.2vh 1.6vw; /* Adds responsive padding */
+  cursor:pointer; /* Changes cursor to pointer on hover */
+  font:15px Arial; /* Sets button font size and family */
+}
+
+/* Styles alternate action buttons */
+.btnAlt{
+  background:#ff8b1f; /* Sets alternate button color */
+  color:#101010; /* Sets text color */
+  border:0; /* Removes border */
+  padding:1.2vh 1.6vw; /* Adds padding */
+  cursor:pointer; /* Indicates the element is clickable */
+  font:15px Arial; /* Sets font size and family */
+}
+
+/* Styles neutral or secondary buttons */
+.btnGray{
+  background:#2b2b2b; /* Dark gray background */
+  color:#e9e9e9; /* Light text color */
+  border:0; /* Removes border */
+  padding:1.2vh 1.6vw; /* Adds padding */
+  cursor:pointer; /* Shows pointer cursor */
+  font:15px Arial; /* Sets font size and family */
+}
+
+/* Styles text input fields */
+.input{
+  width:100%; /* Makes input fields full width */
+  padding:1.2vh 1vw; /* Adds internal spacing */
+  border:1px solid #333; /* Adds a subtle border */
+  background:#101010; /* Sets dark background */
+  color:#e9e9e9; /* Sets text color */
+  font:15px Arial; /* Sets font size and family */
+}
+
+/* Defines a full width grid container */
+.grid{
+  width:100%; /* Makes grid span full width */
+}
+
+/* Styles grid columns */
+.col{
+  vertical-align:top; /* Aligns columns to the top */
+}
+
+/* Styles individual list items */
+.listItem{
+  padding:1.6vh 1vw; /* Adds spacing inside each list item */
+  border:1px solid #2b2b2b; /* Adds a border around the item */
+  background:#151515; /* Sets background color */
+  cursor:pointer; /* Indicates the item is clickable */
+  margin:1vh 0; /* Adds spacing between items */
+}
+
+/* Styles the active or selected list item */
+.listItemActive{
+  border:1px solid #19b59f; /* Highlights the active item with a colored border */
+}
+
+/* Styles muted or secondary text */
+.muted{
+  color:#b6b6b6; /* Sets lighter gray color for less important text */
+}
+
+/* Styles pill like labels */
+.pill{
+  display:inline-block; /* Allows padding and sizing while staying inline */
+  background:#2b2b2b; /* Sets background color */
+  padding:0.6vh 0.8vw; /* Adds internal spacing */
+}
+
+/* Hides elements completely */
+.hidden{
+  display:none; /* Removes the element from layout and view */
+}
+
+/* Styles section titles */
+.sectionTitle{
+  font:18px Arial; /* Sets font size and family */
+  margin:0 0 1vh 0; /* Adds spacing below the title */
+}
+
+/* Styles horizontal rule separators */
+.hr{
+  height:1px; /* Sets thickness of the divider */
+  background:#2b2b2b; /* Sets divider color */
+  margin:2vh 0; /* Adds vertical spacing around the divider */
+}
+
+/* Styles informational notice boxes */
+.notice{
+  background:#101010; /* Sets background color */
+  border:1px solid #2b2b2b; /* Adds border */
+  padding:1.2vh 1vw; /* Adds internal spacing */
+}
+
+/* Styles success or positive feedback boxes */
+.ok{
+  background:#0f1e18; /* Sets green tinted background */
+  border:1px solid #19b59f; /* Adds green border */
+  padding:1.2vh 1vw; /* Adds padding */
+}
+
+/* Styles error or warning feedback boxes */
+.bad{
+  background:#240f0f; /* Sets red tinted background */
+  border:1px solid #ff4b4b; /* Adds red border */
+  padding:1.2vh 1vw; /* Adds padding */
+}

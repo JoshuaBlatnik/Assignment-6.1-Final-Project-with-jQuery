@@ -1,0 +1,449 @@
+/* Defines global CSS variables used throughout the UI for consistent colors */
+:root{
+  --bg:#1e1e1e;          /* Main page background color */
+  --panel:#232323;       /* Primary panel background color */
+  --panel2:#2a2a2a;      /* Secondary panel background color */
+  --top:#1b1b1b;         /* Top navigation bar background */
+  --border:#333333;      /* Default border color */
+  --text:#eaeaea;        /* Primary text color */
+  --muted:#9e9e9e;       /* Muted secondary text color */
+  --teal:#1abc9c;        /* Teal action color */
+  --orange:#f39c12;      /* Orange action color */
+  --blue:#3498db;        /* Blue action color */
+  --red:#e74c3c;         /* Red danger color */
+  --redBorder:#7a1d1d;   /* Dark red border color */
+}
+
+/* Styles the base page layout */
+body{
+  margin:0;                          /* Removes default browser margins */
+  background:var(--bg);              /* Applies the main background color */
+  color:var(--text);                 /* Sets default text color */
+  font-family:Arial;                 /* Sets the global font family */
+}
+
+/* Styles the top navigation bar */
+.topbar{
+  background:var(--top);             /* Sets the top bar background */
+  padding:1.5vh 2vw;                 /* Adds responsive padding */
+  display:flex;                      /* Uses flexbox for layout */
+  justify-content:space-between;     /* Separates left and right content */
+  align-items:center;                /* Vertically centers items */
+}
+
+/* Styles the main brand text */
+.brand{
+  font-size:22px;                    /* Sets brand font size */
+  font-weight:700;                   /* Makes brand text bold */
+  letter-spacing:1px;                /* Adds spacing between letters */
+}
+
+/* Styles the red portion of the brand name */
+.brandRed{
+  color:var(--red);                  /* Applies red highlight color */
+}
+
+/* Container for controls on the right side of the top bar */
+.topControls{
+  display:flex;                      /* Uses flexbox layout */
+  gap:0.6vw;                         /* Adds spacing between controls */
+  align-items:center;                /* Vertically aligns controls */
+}
+
+/* Styles the selected character dropdown */
+.characterSelect{
+  width:28vw;                        /* Sets responsive width */
+  min-width:260px;                   /* Ensures usability on small screens */
+  padding:1vh 1vw;                   /* Adds internal spacing */
+  background:var(--panel);           /* Sets background color */
+  border:1px solid var(--border);    /* Adds border */
+  color:var(--text);                 /* Sets text color */
+}
+
+/* Base button styling */
+.btn{
+  border:none;                       /* Removes default border */
+  padding:1vh 1.2vw;                 /* Adds padding */
+  cursor:pointer;                    /* Shows pointer cursor on hover */
+  font-size:13px;                    /* Sets button font size */
+  font-weight:700;                   /* Makes button text bold */
+  letter-spacing:0.5px;              /* Adds letter spacing */
+}
+
+/* Teal themed button */
+.teal{background:var(--teal);color:#101010;}
+
+/* Orange themed button */
+.orange{background:var(--orange);color:#101010;}
+
+/* Blue themed button */
+.blue{background:var(--blue);color:#ffffff;}
+
+/* Styles red danger buttons */
+.redBtn{
+  background:var(--red);             /* Sets red background */
+  color:#101010;                     /* Sets text color */
+  border:none;                       /* Removes border */
+  padding:1vh 1.2vw;                 /* Adds padding */
+  cursor:pointer;                    /* Shows pointer cursor */
+  font-size:13px;                    /* Sets font size */
+  font-weight:800;                   /* Makes text extra bold */
+  letter-spacing:0.5px;              /* Adds letter spacing */
+}
+
+/* Wraps the main page content */
+.page{
+  width:96vw;                        /* Sets page width */
+  margin:2vh auto;                   /* Centers content with vertical spacing */
+}
+
+/* Styles the footer */
+.footer{
+  position:fixed;                    /* Fixes footer to the bottom */
+  left:0;
+  right:0;
+  bottom:1vh;
+  text-align:center;                 /* Centers footer text */
+  color:#777;                        /* Uses muted color */
+  font-size:13px;                    /* Sets small font size */
+}
+
+/* Styles panel containers */
+.panel{
+  background:var(--panel2);          /* Sets panel background */
+  border:1px solid var(--border);    /* Adds border */
+  width:44vw;                        /* Sets panel width */
+  min-width:360px;                   /* Prevents panel from shrinking too small */
+}
+
+/* Styles the panel header */
+.panelTitle{
+  padding:1.6vh 1.2vw;               /* Adds spacing */
+  background:#3a3a3a;                /* Sets header background */
+  border-bottom:1px solid var(--border); /* Adds divider */
+  font-weight:700;                   /* Makes text bold */
+  letter-spacing:0.5px;              /* Adds letter spacing */
+}
+
+/* Styles the panel body */
+.panelBody{
+  padding:1.6vh 1.2vw;               /* Adds internal spacing */
+}
+
+/* Styles text inputs */
+.input{
+  width:100%;                        /* Makes input full width */
+  padding:1.2vh 1vw;                 /* Adds padding */
+  background:var(--panel);           /* Sets background */
+  border:1px solid var(--border);    /* Adds border */
+  color:var(--text);                 /* Sets text color */
+  font-size:14px;                    /* Sets font size */
+  box-sizing:border-box;             /* Includes padding in width */
+}
+
+/* Container for list items */
+.list{
+  margin-top:1.4vh;                  /* Adds spacing above list */
+}
+
+/* Styles each character row */
+.listItemRow{
+  display:flex;                      /* Uses flexbox layout */
+  justify-content:space-between;     /* Separates content and actions */
+  gap:1vw;                           /* Adds spacing between sections */
+  padding:1.4vh 1vw;                 /* Adds padding */
+  background:#1f1f1f;                /* Sets background color */
+  border:1px solid var(--border);    /* Adds border */
+  margin-bottom:1vh;                 /* Adds spacing between rows */
+  align-items:center;                /* Vertically centers content */
+}
+
+/* Container for character info */
+.rowInfo{
+  display:flex;                      /* Uses flexbox */
+  flex-direction:column;             /* Stacks name and subtitle */
+}
+
+/* Styles the character name */
+.rowName{
+  font-size:14px;                    /* Sets font size */
+}
+
+/* Styles the character subtitle */
+.rowSub{
+  color:var(--muted);                /* Uses muted color */
+  font-size:13px;                    /* Sets font size */
+  margin-top:0.6vh;                  /* Adds spacing */
+}
+
+/* Container for action buttons */
+.rowActions{
+  display:flex;                      /* Uses flexbox */
+  gap:0.4vw;                         /* Adds spacing between buttons */
+  flex-wrap:wrap;                    /* Allows wrapping on small screens */
+  justify-content:flex-end;          /* Aligns buttons to the right */
+}
+
+/* Styles small action buttons */
+.miniBtn{
+  border:none;                       /* Removes border */
+  padding:0.8vh 0.9vw;               /* Adds padding */
+  cursor:pointer;                    /* Shows pointer cursor */
+  font-size:12px;                    /* Sets font size */
+  font-weight:800;                   /* Makes text bold */
+  letter-spacing:0.5px;              /* Adds letter spacing */
+}
+
+/* Color variations for mini buttons */
+.miniBtn.teal{background:var(--teal);color:#101010;}
+.miniBtn.orange{background:var(--orange);color:#101010;}
+.miniBtn.red{background:var(--red);color:#101010;}
+
+/* Styles hint or helper text */
+.hint{
+  margin-top:1.2vh;                  /* Adds spacing above */
+  color:var(--muted);                /* Uses muted text color */
+  font-size:13px;                    /* Sets font size */
+}
+
+/* Styles full screen overlays */
+.overlay{
+  position:fixed;                    /* Covers the entire viewport */
+  left:0;
+  top:0;
+  width:100vw;
+  height:100vh;
+  background:rgba(0,0,0,0.55);       /* Semi transparent dark background */
+  display:flex;                      /* Uses flexbox */
+  align-items:center;                /* Centers vertically */
+  justify-content:center;            /* Centers horizontally */
+  z-index:9999;                      /* Ensures overlay is on top */
+}
+
+/* Hides elements */
+.hidden{
+  display:none;                      /* Removes element from layout */
+}
+
+/* Ensures hidden overlay stays hidden */
+.overlay.hidden{
+  display:none;
+}
+
+/* Styles the main modal window */
+.modal{
+  width:92vw;                        /* Sets responsive width */
+  max-width:1900px;                  /* Prevents overly wide modal */
+  height:86vh;                       /* Sets modal height */
+  background:var(--panel2);          /* Sets background */
+  border:2px solid var(--redBorder); /* Adds red border */
+  box-shadow:0 0 30px rgba(0,0,0,0.7); /* Adds depth shadow */
+  display:flex;                      /* Uses flexbox */
+  flex-direction:column;             /* Stacks header and body */
+}
+
+/* Styles the modal header */
+.modalTop{
+  background:#3a3a3a;                /* Sets header background */
+  height:48px;                       /* Sets header height */
+  display:flex;                      /* Uses flexbox */
+  align-items:center;                /* Centers vertically */
+  justify-content:space-between;     /* Separates title and close button */
+  padding-left:18px;
+  padding-right:12px;
+}
+
+/* Styles the modal title */
+.modalTitle{
+  font-size:16px;                    /* Sets font size */
+  font-weight:700;                   /* Makes title bold */
+}
+
+/* Styles the modal close button */
+.modalClose{
+  width:38px;
+  height:30px;
+  border:1px solid #555;
+  background:#2a2a2a;
+  color:var(--text);
+  cursor:pointer;
+  font-weight:700;
+}
+
+/* Styles the modal body */
+.modalBody{
+  padding:2vh 2vw;                   /* Adds internal spacing */
+  overflow:auto;                     /* Enables scrolling when content overflows */
+}
+
+/* Styles red section headers */
+.sectionRed{
+  color:var(--red);
+  font-weight:700;
+  font-size:13px;
+  letter-spacing:0.6px;
+  margin-bottom:1vh;
+}
+
+/* Wraps the photo section */
+.photoWrap{
+  margin-bottom:2vh;
+}
+
+/* Styles the photo placeholder box */
+.photoBox{
+  height:22vh;
+  min-height:140px;
+  background:#151515;
+  border:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Centers content inside the photo box */
+.photoCenter{
+  display:flex;
+  align-items:center;
+  gap:0.8vw;
+  color:var(--text);
+  font-weight:700;
+  letter-spacing:0.6px;
+}
+
+/* Styles the photo icon placeholder */
+.photoIcon{
+  width:26px;
+  height:20px;
+  border:2px solid var(--text);
+  position:relative;
+  box-sizing:border-box;
+}
+
+/* Draws the inner circle inside the photo icon */
+.photoIcon:before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:8px;
+  height:8px;
+  border:2px solid var(--text);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+}
+
+/* Styles the photo label text */
+.photoText{
+  font-size:13px;
+}
+
+/* Defines the grid layout for the form fields */
+.formGrid{
+  display:grid;
+  grid-template-columns: 1fr 1fr 0.5fr 1fr 1fr 1fr;
+  gap:0.8vh 0.6vw;
+}
+
+/* Styles individual form fields */
+.field{
+  background:#1f1f1f;
+  border:1px solid var(--border);
+  padding:1vh 0.8vw;
+}
+
+/* Styles labels above inputs */
+.fieldLabel{
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:0.6vh;
+}
+
+/* Styles inputs inside form fields */
+.fieldInput{
+  width:100%;
+  padding:0.9vh 0.8vw;
+  background:#141414;
+  border:1px solid var(--border);
+  color:var(--text);
+  box-sizing:border-box;
+}
+
+/* Makes a field span the full width of the grid */
+.wide{
+  grid-column:1 / span 6;
+}
+
+/* Makes a field span two columns */
+.wide2{
+  grid-column:1 / span 2;
+}
+
+/* Styles the bottom area of the modal */
+.modalBottom{
+  display:flex;
+  justify-content:center;
+  margin-top:2.2vh;
+}
+
+/* Styles the add or save button */
+.addBtn{
+  background:var(--teal);
+  color:#101010;
+  border:none;
+  padding:1.2vh 2vw;
+  font-weight:800;
+  cursor:pointer;
+  letter-spacing:0.6px;
+}
+
+/* Styles the delete confirmation modal */
+.confirmModal{
+  width:520px;
+  max-width:92vw;
+  background:var(--panel2);
+  border:2px solid var(--redBorder);
+  box-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+
+/* Styles the confirmation modal header */
+.confirmTop{
+  background:#3a3a3a;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding-left:18px;
+  padding-right:12px;
+}
+
+/* Styles the confirmation modal title */
+.confirmTitle{
+  font-size:16px;
+  font-weight:700;
+}
+
+/* Styles the confirmation modal body */
+.confirmBody{
+  padding:2vh 2vw;
+}
+
+/* Styles the confirmation text */
+.confirmText{
+  font-size:14px;
+  color:var(--text);
+}
+
+/* Highlights the character name in the confirmation dialog */
+.confirmName{
+  color:var(--red);
+  font-weight:800;
+}
+
+/* Styles the confirmation action buttons */
+.confirmActions{
+  display:flex;
+  justify-content:flex-end;
+  gap:0.8vw;
+  margin-top:2vh;
+}
